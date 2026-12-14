@@ -1,6 +1,6 @@
 # Repository status
 
-**Last updated:** 2026-11-25
+**Last updated:** 2026-12-14
 
 **Purpose:** Electrical engineering learning and portfolio work, with embedded systems/firmware and digital hardware as the main direction.
 
@@ -28,12 +28,28 @@ The new example material was created with AI assistance for this setup. It is no
 
 ## Verification scope
 
+The following checks refer to the original setup on 2026-11-25.
+
 - Local links in the new Markdown material were checked.
 - The ADC bin-width and RC calculation values were checked programmatically.
 - CSV forms were checked to contain headers only.
 - The new content was reviewed for unsupported achievement claims, private data, and third-party material.
 
 No C/C++ program was built by this setup. No SPICE simulation or physical measurement was performed. No automatic execution workflow is supplied.
+
+## R02 template checks (2026-12-14)
+
+R02 revises the R01 infrastructure candidate based on `bd490d7`.
+Owner review and integration are pending. These AI-assisted checks used
+isolated copies on Debian 13. Windows/MSYS2 runtime testing was not performed.
+
+- The [C17 and C++20 starters](templates/cpp-project/README.md) printed `C starter`
+  and `C++ starter` with GCC/G++ 14.2, Make 4.4.1 and CMake 3.31.6 Debug.
+  GDB 16.3 stepped through both despite read-only `/proc` warnings.
+- The [ngspice copy and numerical checks](templates/spice-project/README.md) used
+  ngspice 44.2 CLI and Python 3.12.14. The synthetic RC simulation gave
+  2.085998 V at 10 ms and 3.277765 V at 50 ms, both within 1 mV of prediction.
+  The original reference retains its zero print step. No bench measurements were taken.
 
 ## Current next step
 

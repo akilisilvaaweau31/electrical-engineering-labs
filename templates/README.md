@@ -2,13 +2,17 @@
 
 Copy only the template you need into the actual project directory. Replace prompts with your own content and remove irrelevant sections. Keep unperformed work marked pending.
 
+Commands assume the tools are on `PATH`. Check the selected executable with
+`command -v cmake` in a POSIX shell. If needed, substitute the quoted full path
+to the executable or launcher and record it with the version.
+
 | Need | Template |
 | --- | --- |
 | Analyze, simulate, or measure a circuit/system | [Lab record](lab/README.md) |
 | Record raw observations | [Measurements CSV](lab/measurements.csv) |
 | Track uncertainty contributors | [Uncertainty CSV](lab/uncertainty-budget.csv) |
-| Start a C/C++ project with reproducible instructions | [C++ project](cpp-project/README.md) |
-| Organize a SPICE experiment | [SPICE project](spice-project/README.md) |
+| Build a C17 or C++20 starter with Make or CMake | [C/C++ project](cpp-project/README.md) |
+| Run a reference circuit and check ngspice results | [SPICE project](spice-project/README.md) |
 | Start a board-specific firmware project later | [Firmware project](firmware-project/README.md) |
 | Document components and connections | [Hardware record](hardware/README.md) |
 | Explain a finished or substantial project to a reviewer | [Case study](case-study.md) |
